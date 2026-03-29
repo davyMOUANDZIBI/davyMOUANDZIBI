@@ -77,7 +77,8 @@ Je documente ma formation DevSecOps ici sur GitHub en partant de 0 sans tenir co
 
 | Statut | Concept |
 |--------|---------|
-| 🔄 En cours | 🐧 Linux & ligne de commande |
+| 🔄 En cours | Culture Devops |
+| ⬜ À venir | 🐧 Linux & ligne de commande |
 | ⬜ À venir | 🐳 Docker & conteneurisation |
 | ⬜ À venir | 🔧 Git avancé & GitHub comme vitrine |
 | ⬜ À venir | ⚙️ CI/CD avec GitHub Actions |
@@ -93,7 +94,7 @@ Je documente ma formation DevSecOps ici sur GitHub en partant de 0 sans tenir co
 <div align="center">
 
 [![Discutons sur LinkedIn](https://img.shields.io/badge/Discutons_sur_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/garcia-andrez-davy-mouandzibi)
-[![Explorer mes repos](https://img.shields.io/badge/Explorer_mes_repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davyMOUANDZIBI?tab=repositories)
+[![Explorer mes repos](https://img.shields.io/badge/Explorer_mes_repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davyMOUANDZIBIt?tab=repositories)
 
 </div>
 
