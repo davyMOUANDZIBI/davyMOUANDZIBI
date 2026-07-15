@@ -77,10 +77,10 @@ Je documente ma formation DevSecOps ici sur GitHub en partant de 0 sans tenir co
 
 | Statut | Concept |
 |--------|---------|
-| 🔄 En cours | Culture Devops |
-| ⬜ À venir | 🐧 Linux & ligne de commande |
-| ⬜ À venir | 🐳 Docker & conteneurisation |
-| ⬜ À venir | 🔧 Git avancé & GitHub comme vitrine |
+| ✅️ Terminé | Culture Devops |
+| ✅️ Terminé 🐧 Linux & ligne de commande |
+| ✅️ Terminé | 🐳 Docker & conteneurisation |
+| ✅️ Terminé| 🔧 Git avancé & GitHub comme vitrine |
 | ⬜ À venir | ⚙️ CI/CD avec GitHub Actions |
 | ⬜ À venir | 🏗️ Infrastructure as Code — Terraform |
 | ⬜ À venir | 📊 Monitoring & Observabilité |
