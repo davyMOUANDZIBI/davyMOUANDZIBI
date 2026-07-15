@@ -81,7 +81,7 @@ Je documente ma formation DevSecOps ici sur GitHub en partant de 0 sans tenir co
 | ✅️ Terminé 🐧 Linux & ligne de commande |
 | ✅️ Terminé | 🐳 Docker & conteneurisation |
 | ✅️ Terminé| 🔧 Git avancé & GitHub comme vitrine |
-| ⬜ À venir | ⚙️ CI/CD avec GitHub Actions |
+| ✅️ Terminé | ⚙️ CI/CD avec GitHub Actions |
 | ⬜ À venir | 🏗️ Infrastructure as Code — Terraform |
 | ⬜ À venir | 📊 Monitoring & Observabilité |
 | ⬜ À venir | 🛡️ Sécurité Web — OWASP Top 10 |
